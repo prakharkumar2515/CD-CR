@@ -1,0 +1,21 @@
+# Task List: CDCR Research Paper Drafting
+
+- `[ ]` **Phase 1: Part I (Theory)**
+  - `[ ]` Draft Section 1: Abstract
+  - `[ ]` Draft Section 2: Introduction (Evolution from Single LLM to Agentic Workflows, Limitations, CDCR Contributions)
+  - `[ ]` Draft Section 3: Background & Related Work (Detailed comparison with CrewAI, AutoGen, LangGraph, Claude Code, Cursor, Antigravity, etc.)
+  - `[ ]` Draft Section 4: Problem Formulation (Mathematical definitions of $W, C, T, EC, G$, Node, Dependency, Feedback Edge, State, Lifecycle)
+  - `[ ]` Draft Section 5: Fundamental Architectural Principles (Principles 1-6 with cost/performance trade-offs for Principle 5) & CDCR Execution Model (Request -> Profile -> Route -> Plan -> Compile -> Execute -> Evaluate -> Mutate -> Synthesize -> Persist)
+- `[ ]` **Phase 2: Part II (Architecture)**
+  - `[ ]` Draft Section 6: System Architecture (Component-by-component explanation)
+  - `[ ]` Draft Section 7: Adaptive Execution Graph (Static DAG vs. Dynamic Graph, feedback loops, confidence propagation)
+  - `[ ]` Draft Section 8: Execution Context Compiler (Input/Output details, minimal context compilation)
+  - `[ ]` Draft Section 9: Runtime Optimizations (Caching, delta compilation, parallelism, model selection)
+- `[ ]` **Phase 3: Part III (Algorithms)**
+  - `[ ]` Draft Section 10: Core Algorithms (Pseudocode for Algorithms 1-7)
+- `[ ]` **Phase 4: Part IV (Implementation & Evaluation)**
+  - `[ ]` Draft Section 11: Prototype Implementation (Specs, models, environment)
+  - `[ ]` Draft Section 12: Experimental Evaluation (Comparative evaluation on smaller tasks vs. existing agentic frameworks, measuring latency, cost, and robustness/mutations)
+  - `[ ]` Draft Section 13: Case Studies (Coding, research, documentation, DevOps)
+  - `[ ]` Draft Section 14: Discussion (Strengths, weaknesses, tradeoffs)
+  - `[ ]` Draft Section 15: Conclusion & References

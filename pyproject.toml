@@ -1,0 +1,16 @@
+[project]
+name = "cd-cr"
+version = "0.1.0"
+description = "Capability-Driven Dynamic Cognitive Runtime"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pydantic>=2.0.0",
+    "networkx>=3.0",
+    "google-generativeai>=0.8.0",
+    "openai>=1.0.0",
+    "httpx>=0.24.0",
+    "duckduckgo-search>=6.0.0",
+    "rich>=13.0.0",
+]
+
